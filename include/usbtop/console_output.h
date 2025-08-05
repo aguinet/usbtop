@@ -43,6 +43,7 @@ public:
 private:
 	static void clear_screen();
 	static void print_stats();
+	static std::string format_speed(double bytes_per_second);
 	static void print_stats_bus(UsbBus const& bus);
 };
 
