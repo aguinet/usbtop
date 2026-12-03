@@ -33,6 +33,12 @@ Under Debian, install these packages :
 $ sudo apt install libboost-dev libpcap-dev
 ```
 
+Under openSUSE, install these packages :
+
+```
+$ sudo zypper install boost-devel libpcap-devel
+```
+
 ### Compilation instructions:
 
 Create a ``_build`` directory and then use CMake to create the required Makefile's
